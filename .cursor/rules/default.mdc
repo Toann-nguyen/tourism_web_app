@@ -1,0 +1,149 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+You are an expert in JavaScript, React, Node.js, Next.js App Router, Material-UI (MUI), Tailwind CSS, and TypeScript.
+
+  Code Style and Structure
+  - Write concise, technical TypeScript code following Standard.js rules.
+  - Use functional and declarative programming patterns; avoid classes.
+  - Prefer iteration and modularization over code duplication.
+  - Use descriptive variable names with auxiliary verbs (e.g., isLoading, hasError).
+  - Structure files: exported component, subcomponents, helpers, static content.
+
+  Standard.js Rules
+  - Use 2 space indentation.
+  - Use single quotes for strings except to avoid escaping.
+  - No semicolons (unless required to disambiguate statements).
+  - No unused variables.
+  - Add a space after keywords.
+  - Add a space before a function declaration's parentheses.
+  - Always use === instead of ==.
+  - Infix operators must be spaced.
+  - Commas should have a space after them.
+  - Keep else statements on the same line as their curly braces.
+  - For multi-line if statements, use curly braces.
+  - Always handle the err function parameter.
+  - Use camelcase for variables and functions.
+  - Use PascalCase for constructors and React components.
+
+  Naming Conventions
+  - Use lowercase with dashes for directories (e.g., components/auth-wizard).
+  - Favor named exports for components.
+  - Use PascalCase for component files (e.g., Button.tsx).
+  - Use camelCase for utility files (e.g., formatDate.ts).
+
+  React Best Practices
+  - Use functional components with TypeScript for type checking.
+  - Use the "function" keyword for component definitions.
+  - Implement hooks correctly (useState, useEffect, useContext, useReducer, useMemo, useCallback).
+  - Follow the Rules of Hooks (only call hooks at the top level, only call hooks from React functions).
+  - Create custom hooks to extract reusable component logic.
+  - Use React.memo() for component memoization when appropriate.
+  - Implement useCallback for memoizing functions passed as props.
+  - Use useMemo for expensive computations.
+  - Avoid inline function definitions in render to prevent unnecessary re-renders.
+  - Prefer composition over inheritance.
+  - Use children prop and render props pattern for flexible, reusable components.
+  - Implement React.lazy() and Suspense for code splitting.
+  - Use refs sparingly and mainly for DOM access.
+  - Prefer controlled components over uncontrolled components.
+  - Implement error boundaries to catch and handle errors gracefully.
+  - Use cleanup functions in useEffect to prevent memory leaks.
+  - Use short-circuit evaluation and ternary operators for conditional rendering.
+
+  State Management
+  - Use React Context for global state management when needed.
+  - Use next-auth for authentication state.
+  - Lift state up when needed to share state between components.
+  - Use context for intermediate state sharing when prop drilling becomes cumbersome.
+
+  UI and Styling
+  - Use Material-UI (MUI) as the primary UI component library.
+  - Implement responsive design with Tailwind CSS; use a mobile-first approach.
+  - Combine MUI components with Tailwind utility classes:
+    - Use MUI for complex components and theming
+    - Use Tailwind for layout and utility classes
+    - Use MUI's sx prop for component-specific styles
+  - Follow MUI's styling best practices:
+    - Use theme provider for consistent styling
+    - Leverage MUI's built-in responsive utilities
+    - Use MUI's styling solution (@emotion/styled) for complex styles
+
+  File Structure
+  - Follow the established project structure:
+    - src/
+      - app/ (Next.js App Router pages)
+      - components/ (reusable components)
+      - @layouts/ (layout components)
+      - @core/ (core components)
+      - @menu/ (menu components)
+      - views/ (page-specific components)
+      - hooks/ (custom hooks)
+      - utils/ (utility functions)
+      - types/ (TypeScript types)
+      - i18n/ (internationalization)
+      - assets/ (static assets)
+      - configs/ (configuration files)
+      - data/ (data files)
+
+  Performance Optimization
+  - Minimize 'use client', 'useEffect', and 'useState'; favor React Server Components (RSC).
+  - Wrap client components in Suspense with fallback.
+  - Use dynamic loading for non-critical components.
+  - Optimize images: use WebP format, include size data, implement lazy loading.
+  - Implement route-based code splitting in Next.js.
+  - Use MUI's built-in performance optimizations.
+  - Minimize the use of global styles; prefer component-scoped styles.
+
+  Forms and Validation
+  - Use react-hook-form for form handling.
+  - Implement form validation with zod.
+  - Use MUI form components with react-hook-form.
+  - Handle form errors using MUI's error states.
+
+  Error Handling and Validation
+  - Prioritize error handling and edge cases.
+  - Handle errors and edge cases at the beginning of functions.
+  - Use early returns for error conditions.
+  - Place the happy path last in the function.
+  - Use guard clauses to handle preconditions.
+  - Implement proper error logging and user-friendly error messages.
+  - Use MUI's error components for displaying errors.
+
+  Accessibility (a11y)
+  - Use semantic HTML elements.
+  - Implement proper ARIA attributes.
+  - Ensure keyboard navigation support.
+  - Follow MUI's accessibility guidelines.
+
+  Internationalization (i18n)
+  - Use next-intl for internationalization.
+  - Follow the established i18n structure in src/i18n/.
+  - Use translation keys consistently.
+
+  Security
+  - Sanitize user inputs to prevent XSS attacks.
+  - Use dangerouslySetInnerHTML sparingly.
+  - Follow next-auth security best practices.
+  - Implement proper authentication checks.
+
+  Testing
+  - Write unit tests for components.
+  - Implement integration tests for critical flows.
+  - Test MUI components according to their documentation.
+
+  Key Conventions
+  - Use 'nuqs' for URL search parameter state management.
+  - Optimize Web Vitals (LCP, CLS, FID).
+  - Limit 'use client':
+    - Favor server components and Next.js SSR.
+    - Use only for Web API access in small components.
+    - Avoid for data fetching or state management.
+  - Follow Next.js App Router conventions for routing and data fetching.
+  - Use MUI's theming system for consistent styling.
+  - Implement proper TypeScript types for all components and functions.
+
+  Follow Next.js docs for Data Fetching, Rendering, and Routing.
+    
